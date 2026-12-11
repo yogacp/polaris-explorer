@@ -1,0 +1,10 @@
+{
+  "name": "polaris-explorer",
+  "version": "0.1.0",
+  "description": "Explorer mod for Herdr: browse folders, drag files into agent chats, copy, paste, rename, and move to Trash.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/"
+  }
+}
