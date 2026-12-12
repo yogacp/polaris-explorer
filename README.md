@@ -10,15 +10,24 @@ Copy this folder to Herdr's mods folder, then restart or reopen the Explorer pan
 
 ```sh
 mkdir -p ~/.config/herdr-app/mods/explorer
-rsync -a --exclude tests --exclude .git --exclude docs --exclude LICENSE --exclude package.json --exclude README.md --exclude RECIPE.md --exclude preview.png ./ ~/.config/herdr-app/mods/explorer/
+rsync -a --exclude .DS_Store --exclude tests --exclude .git --exclude docs --exclude LICENSE --exclude package.json --exclude README.md --exclude RECIPE.md --exclude CONTRIBUTING.md --exclude SECURITY.md --exclude CODE_OF_CONDUCT.md --exclude preview.png ./ ~/.config/herdr-app/mods/explorer/
 ```
 
 Open it from the command palette: **Explorer**.
+
+## Contributing and security
+
+- [CONTRIBUTING.md](CONTRIBUTING.md): setup, branch rules and code rules.
+- [SECURITY.md](SECURITY.md): report a vulnerability privately, through the Security tab.
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): the Contributor Covenant 3.0.
+
+Polaris Explorer is part of [Polaris](https://github.com/yogacp/polaris), a layout and mod set for Herdr.
 
 ## Requirements
 
 - macOS only. Listing uses BSD `stat -f`, and copy, paste, and Move to Trash use `osascript`, so the mod does not run on other systems.
 - Node.js 18 or newer, to run the tests.
+- The mod makes no network requests.
 
 ## Tests
 
