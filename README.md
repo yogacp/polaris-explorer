@@ -30,4 +30,4 @@ The tests cover the listing, search, selection, and menu rules. They run without
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). The icons in `icons/` are from [Lucide](https://lucide.dev) (ISC), with Feather notices in `icons/LICENSE-lucide.txt`.
+MIT. See [LICENSE](LICENSE). The file and folder icons in `icons/` are Polaris icons, made for this project and released under the same MIT licence. The chevron in `icons/chevron-right.svg` and the mod icon `icon.svg` are from [Lucide](https://lucide.dev) (ISC), with Feather notices in `icons/LICENSE-lucide.txt`.

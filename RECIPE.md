@@ -33,7 +33,7 @@ A folder browser for the shown space. Drag files from it into any agent's chat t
 - **gpui-kit and gpui-base:** `View`, `div`, `svg`, `Input`, `InputState`, `h_flex`, `v_flex`.
 - **Programs run with `exec` (argument arrays, no shell):** `find` (listing, search, and a symlink check before paste), `stat -f` (type, mtime, size), `test` (existence checks before rename and paste), `cp -R -n` (paste), `mv -n` (rename), `osascript -l JavaScript` (clipboard read and write through NSPasteboard, and Move to Trash through Finder).
 - **Shared state key:** `explorer.state` (show hidden).
-- **Art:** Lucide icons (ISC licence, with Feather notices), in `icons/`, and `icon.svg`.
+- **Art:** Polaris file and folder icons in `icons/` (chosen by `icons/icon-map.json` through `icons.js`), the Lucide chevron in `icons/` and the Lucide mod icon `icon.svg` (ISC licence, with Feather notices).
 
 ## Watch out
 
